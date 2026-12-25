@@ -151,6 +151,7 @@
 
 ## Featured
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant with signed APK releases.
 | App | Info |
 | :--- | :--- |
 | <a href="https://www.openapk.net/aster-mail-encrypted-email/org.astermail.android/"><img src="https://www.openapk.net/images/icons/aster-mail-encrypted-email-apk-for-android.png" height="48" width="48" alt="Aster Mail: Encrypted Email"></a> | <a href="https://www.openapk.net/aster-mail-encrypted-email/org.astermail.android/"><b>Aster Mail: Encrypted Email</b></a><br/>Private email app with end-to-end encryption, aliases, and custom domains<br/><a href="https://github.com/Aster-Privacy/Aster-Android">Repo</a> &nbsp;&middot;&nbsp; <a href="https://www.openapk.net/aster-mail-encrypted-email/org.astermail.android/apk/download">↓Download</a> &nbsp;&middot;&nbsp; by <a href="https://github.com/Aster-Privacy">@Aster Communications Inc.</a>|
