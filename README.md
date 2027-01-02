@@ -151,6 +151,7 @@
 
 ## Featured
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant with signed APK releases.
 | App | Info |
 | :--- | :--- |
 | <a href="https://www.openapk.net/zenith/com.etrisad.zenith/"><img src="https://www.openapk.net/images/icons/zenith-apk-for-android.png" height="48" width="48" alt="Zenith"></a> | <a href="https://www.openapk.net/zenith/com.etrisad.zenith/"><b>Zenith</b></a><br/>MD3E Digital Wellbeing App<br/><a href="https://github.com/1372Slash/Zenith">Repo</a> &nbsp;&middot;&nbsp; <a href="https://www.openapk.net/zenith/com.etrisad.zenith/apk/download">↓Download</a> &nbsp;&middot;&nbsp; by <a href="https://github.com/1372Slash">@1372Slash</a>|
